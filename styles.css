@@ -1,11 +1,11 @@
 :root {
-  --bg: #070708;
-  --panel: #131318;
-  --border: #2c2c2c;
-  --text: #ffffff;
-  --muted: #b5b5c0;
-  --electric: #0d34e9;
-  --electric-hover: #315bf5;
+  --bg: #0b1120;
+  --panel: #131c31;
+  --border: #253352;
+  --text: #f8fafc;
+  --muted: #b6c2d9;
+  --electric: #e11d48;
+  --electric-hover: #f97316;
 }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin: 0; font-family: "Inter", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
